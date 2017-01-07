@@ -21,3 +21,5 @@ Here is a short instruction how to do it on linux.
 4.Start UR-Wallet with Option --fast
 
 It would take some time to sync the correct Blockchain, the initial Boot-Nodes are hardcoded into the Wallet-Source.
+
+_(The commands are in the code-boxes, you are able to copy and past them into your Linux-Terminal.)_
